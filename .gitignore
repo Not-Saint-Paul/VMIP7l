@@ -37,3 +37,12 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+# IDE and local application files
+.idea/
+/.scannerwork/
+/data/
+/logs/
+*.mv.db
+*.trace.db
+*.lock.db
